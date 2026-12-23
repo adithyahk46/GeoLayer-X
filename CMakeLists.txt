@@ -1,9 +1,21 @@
 cmake_minimum_required(VERSION 3.16)
+
+if(NOT DEFINED CMAKE_TOOLCHAIN_FILE)
+    if(DEFINED ENV{VCPKG_ROOT} AND EXISTS "$ENV{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake")
+        set(CMAKE_TOOLCHAIN_FILE "$ENV{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake"
+            CACHE FILEPATH "vcpkg toolchain file")
+    elseif(EXISTS "C:/vcpkg/scripts/buildsystems/vcpkg.cmake")
+        set(CMAKE_TOOLCHAIN_FILE "C:/vcpkg/scripts/buildsystems/vcpkg.cmake"
+            CACHE FILEPATH "vcpkg toolchain file")
+    endif()
+endif()
+
 project(GeoLayer-X CXX)
 include(GNUInstallDirs)
 set(APP_NAME GLX)
 
 option(GLX_BUILD_2D_MAP "Build the 2D map view" OFF)
+option(GLX_DEPLOY_QT "Copy Qt runtime dependencies to deployment/bin" ON)
 
 # C++ Standard
 set(CMAKE_CXX_STANDARD 17)

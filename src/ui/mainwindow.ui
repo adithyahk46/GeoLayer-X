@@ -13,22 +13,7 @@
   <property name="windowTitle">
    <string>Application</string>
   </property>
-  <widget class="QWidget" name="centralwidget">
-   <layout class="QVBoxLayout" name="verticalLayout">
-    <property name="leftMargin">
-     <number>4</number>
-    </property>
-    <property name="topMargin">
-     <number>4</number>
-    </property>
-    <property name="rightMargin">
-     <number>4</number>
-    </property>
-    <property name="bottomMargin">
-     <number>4</number>
-    </property>
-   </layout>
-  </widget>
+  <widget class="QWidget" name="centralwidget"/>
   <widget class="QMenuBar" name="menubar">
    <property name="geometry">
     <rect>
@@ -68,9 +53,9 @@
     </widget>
     <addaction name="actionFullScreen"/>
     <addaction name="menuMap_View"/>
-    <addaction name="actionToolbars"/>
     <addaction name="menuDockPanels"/>
     <addaction name="actionTheame"/>
+    <addaction name="menuToolbars"/>
    </widget>
    <widget class="QMenu" name="menuTools">
     <property name="title">
@@ -125,7 +110,7 @@
   </widget>
   <widget class="QToolBar" name="toolbarProject">
    <property name="windowTitle">
-    <string>Main Toolbar</string>
+    <string>Project</string>
    </property>
    <attribute name="toolBarArea">
     <enum>LeftToolBarArea</enum>
@@ -142,7 +127,7 @@
   <widget class="QStatusBar" name="statusbar"/>
   <widget class="QToolBar" name="toolbarMapIntraction">
    <property name="windowTitle">
-    <string>toolBar</string>
+    <string>Map Interaction</string>
    </property>
    <attribute name="toolBarArea">
     <enum>LeftToolBarArea</enum>
@@ -157,7 +142,7 @@
   </widget>
   <widget class="QToolBar" name="toolBar">
    <property name="windowTitle">
-    <string>toolBar</string>
+    <string>Editing</string>
    </property>
    <attribute name="toolBarArea">
     <enum>LeftToolBarArea</enum>
@@ -177,14 +162,14 @@
   </widget>
   <widget class="QDockWidget" name="dockWidget">
    <attribute name="dockWidgetArea">
-    <number>8</number>
+    <number>4</number>
    </attribute>
    <widget class="QWidget" name="dockWidgetContents">
     <layout class="QHBoxLayout" name="horizontalLayout">
      <item>
-      <widget class="QDialogButtonBox" name="buttonBox">
-       <property name="standardButtons">
-        <set>QDialogButtonBox::StandardButton::Cancel|QDialogButtonBox::StandardButton::Ok</set>
+      <widget class="QPushButton" name="pushButton">
+       <property name="text">
+        <string>PushButton</string>
        </property>
       </widget>
      </item>
@@ -194,7 +179,7 @@
   <action name="actionOpenEarthFile">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionOpenEarthFile.png</normaloff>:/icons/mActionOpenEarthFile.png</iconset>
+     <normaloff>:/icons/project/mActionOpenEarthFile.png</normaloff>:/icons/project/mActionOpenEarthFile.png</iconset>
    </property>
    <property name="text">
     <string>&amp;Open earth file..</string>
@@ -221,8 +206,8 @@
   </action>
   <action name="actionSky">
    <property name="icon">
-    <iconset>
-     <normaloff>:/images/themes/default/mActionAddRing.svg</normaloff>:/images/themes/default/mActionAddRing.svg</iconset>
+    <iconset resource="../../resources/resources.qrc">
+     <normaloff>:/icons/layerEdit/mActionAddRing.svg</normaloff>:/icons/layerEdit/mActionAddRing.svg</iconset>
    </property>
    <property name="text">
     <string>Sky</string>
@@ -241,7 +226,7 @@
   <action name="actionNew_project">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionFileNew.svg</normaloff>:/icons/mActionFileNew.svg</iconset>
+     <normaloff>:/icons/project/mActionFileNew.svg</normaloff>:/icons/project/mActionFileNew.svg</iconset>
    </property>
    <property name="text">
     <string>New project</string>
@@ -250,7 +235,7 @@
   <action name="actionOpen_Project">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionFileOpen.svg</normaloff>:/icons/mActionFileOpen.svg</iconset>
+     <normaloff>:/icons/project/mActionFileOpen.svg</normaloff>:/icons/project/mActionFileOpen.svg</iconset>
    </property>
    <property name="text">
     <string>Open Project</string>
@@ -259,7 +244,7 @@
   <action name="actionSave_Project">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionFileSave.svg</normaloff>:/icons/mActionFileSave.svg</iconset>
+     <normaloff>:/icons/project/mActionFileSave.svg</normaloff>:/icons/project/mActionFileSave.svg</iconset>
    </property>
    <property name="text">
     <string>Save Project</string>
@@ -268,15 +253,10 @@
   <action name="actionSave_as">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionFileSaveAs.svg</normaloff>:/icons/mActionFileSaveAs.svg</iconset>
+     <normaloff>:/icons/project/mActionFileSaveAs.svg</normaloff>:/icons/project/mActionFileSaveAs.svg</iconset>
    </property>
    <property name="text">
     <string>Save as</string>
-   </property>
-  </action>
-  <action name="actionToolbars">
-   <property name="text">
-    <string>Toolbars</string>
    </property>
   </action>
   <action name="actionTheame">
@@ -290,7 +270,7 @@
   <action name="mActionZoomIn">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionZoomIn.svg</normaloff>:/icons/mActionZoomIn.svg</iconset>
+     <normaloff>:/icons/mapInteraction/mActionZoomIn.svg</normaloff>:/icons/mapInteraction/mActionZoomIn.svg</iconset>
    </property>
    <property name="text">
     <string>ZoomIn</string>
@@ -305,7 +285,7 @@
   <action name="mActionZoomOut">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionZoomOut.svg</normaloff>:/icons/mActionZoomOut.svg</iconset>
+     <normaloff>:/icons/mapInteraction/mActionZoomOut.svg</normaloff>:/icons/mapInteraction/mActionZoomOut.svg</iconset>
    </property>
    <property name="text">
     <string>ZOut</string>
@@ -320,7 +300,7 @@
   <action name="mActionZoomToArea">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionZoomToArea.svg</normaloff>:/icons/mActionZoomToArea.svg</iconset>
+     <normaloff>:/icons/mapInteraction/mActionZoomToArea.svg</normaloff>:/icons/mapInteraction/mActionZoomToArea.svg</iconset>
    </property>
    <property name="text">
     <string>ZToArea</string>
@@ -337,7 +317,7 @@
   <action name="mActionZoomToFullExtent">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionZoomFullExtent.svg</normaloff>:/icons/mActionZoomFullExtent.svg</iconset>
+     <normaloff>:/icons/mapInteraction/mActionZoomFullExtent.svg</normaloff>:/icons/mapInteraction/mActionZoomFullExtent.svg</iconset>
    </property>
    <property name="text">
     <string>ZoomToHome</string>
@@ -352,7 +332,7 @@
   <action name="actionDrawPolygon">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionAddPolygon.svg</normaloff>:/icons/mActionAddPolygon.svg</iconset>
+     <normaloff>:/icons/layerEdit/mActionAddPolygon.svg</normaloff>:/icons/layerEdit/mActionAddPolygon.svg</iconset>
    </property>
    <property name="text">
     <string>DrawPolygon</string>
@@ -367,7 +347,7 @@
   <action name="actionDrawPolyLine">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionAddPolyline.svg</normaloff>:/icons/mActionAddPolyline.svg</iconset>
+     <normaloff>:/icons/layerEdit/mActionAddPolyline.svg</normaloff>:/icons/layerEdit/mActionAddPolyline.svg</iconset>
    </property>
    <property name="text">
     <string>DrawPolyLine</string>
@@ -382,7 +362,7 @@
   <action name="actionDrawCircle">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionAddRing.svg</normaloff>:/icons/mActionAddRing.svg</iconset>
+     <normaloff>:/icons/layerEdit/mActionAddRing.svg</normaloff>:/icons/layerEdit/mActionAddRing.svg</iconset>
    </property>
    <property name="text">
     <string>DrawCircle</string>
@@ -397,7 +377,7 @@
   <action name="actionDrawRectangle">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionAddRectangle.png</normaloff>:/icons/mActionAddRectangle.png</iconset>
+     <normaloff>:/icons/layerEdit/mActionAddRectangle.png</normaloff>:/icons/layerEdit/mActionAddRectangle.png</iconset>
    </property>
    <property name="text">
     <string>DrawRectangle</string>
@@ -412,7 +392,7 @@
   <action name="actionAddPoints">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionAddPoints.png</normaloff>:/icons/mActionAddPoints.png</iconset>
+     <normaloff>:/icons/layerEdit/mActionAddPoints.png</normaloff>:/icons/layerEdit/mActionAddPoints.png</iconset>
    </property>
    <property name="text">
     <string>DrawPoints</string>
@@ -447,7 +427,7 @@
   <action name="mActionToggleEditing">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionToggleEditing.svg</normaloff>:/icons/mActionToggleEditing.svg</iconset>
+     <normaloff>:/icons/layerEdit/mActionToggleEditing.svg</normaloff>:/icons/layerEdit/mActionToggleEditing.svg</iconset>
    </property>
    <property name="text">
     <string>Toggle Editing</string>
@@ -459,7 +439,7 @@
   <action name="mActionEditCut">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionEditCut.svg</normaloff>:/icons/mActionEditCut.svg</iconset>
+     <normaloff>:/icons/layerEdit/mActionEditCut.svg</normaloff>:/icons/layerEdit/mActionEditCut.svg</iconset>
    </property>
    <property name="text">
     <string>CutFeature</string>
@@ -474,7 +454,7 @@
   <action name="mActionEditCopy">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionEditCopy.svg</normaloff>:/icons/mActionEditCopy.svg</iconset>
+     <normaloff>:/icons/layerEdit/mActionEditCopy.svg</normaloff>:/icons/layerEdit/mActionEditCopy.svg</iconset>
    </property>
    <property name="text">
     <string>CopyFeature</string>
@@ -489,7 +469,7 @@
   <action name="mActionEditPaste">
    <property name="icon">
     <iconset resource="../../resources/resources.qrc">
-     <normaloff>:/icons/mActionEditPaste.svg</normaloff>:/icons/mActionEditPaste.svg</iconset>
+     <normaloff>:/icons/layerEdit/mActionEditPaste.svg</normaloff>:/icons/layerEdit/mActionEditPaste.svg</iconset>
    </property>
    <property name="text">
     <string>PasteFeature</string>
@@ -499,6 +479,11 @@
    </property>
    <property name="menuRole">
     <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="menuToolbars">
+   <property name="text">
+    <string>ToolBars</string>
    </property>
   </action>
  </widget>

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 740" width="740" height="740">
+  <defs>
+    
+    <filter id="star-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#001228" flood-opacity="0.35" />
+    </filter>
+    <filter id="needle-shadow" x="-20%" y="-10%" width="140%" height="120%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2.5" flood-color="#000a1a" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  
+  <g id="outer-bezel" transform="translate(375, 366)">
+    
+    <circle cx="0" cy="0" r="245" fill="none" stroke="#0c203e" stroke-width="2.5" />
+    
+    <circle cx="0" cy="0" r="219" fill="none" stroke="#0c203e" stroke-width="4" />
+
+    
+    <line x1="0" y1="-219" x2="0" y2="-245" stroke="#0c203e" stroke-width="3.5" />
+    <line x1="219" y1="0" x2="245" y2="0" stroke="#0c203e" stroke-width="3.5" />
+    <line x1="0" y1="219" x2="0" y2="245" stroke="#0c203e" stroke-width="3.5" />
+    <line x1="-219" y1="0" x2="-245" y2="0" stroke="#0c203e" stroke-width="3.5" />
+
+    
+    <line x1="173.2" y1="-173.2" x2="188.8" y2="-188.8" stroke="#0c203e" stroke-width="2.5" />
+    <line x1="173.2" y1="173.2" x2="188.8" y2="188.8" stroke="#0c203e" stroke-width="2.5" />
+    <line x1="-173.2" y1="173.2" x2="-188.8" y2="188.8" stroke="#0c203e" stroke-width="2.5" />
+    <line x1="-173.2" y1="-173.2" x2="-188.8" y2="-188.8" stroke="#0c203e" stroke-width="2.5" />
+
+    
+    <g stroke="#0c203e" stroke-linecap="butt">
+      
+      <g id="ticks-quadrant-1">
+        
+        <line x1="0" y1="-219" x2="0" y2="-233" stroke-width="2.5" transform="rotate(10)" />
+        <line x1="0" y1="-219" x2="0" y2="-233" stroke-width="2.5" transform="rotate(20)" />
+        <line x1="0" y1="-219" x2="0" y2="-233" stroke-width="2.5" transform="rotate(30)" />
+        <line x1="0" y1="-219" x2="0" y2="-233" stroke-width="2.5" transform="rotate(40)" />
+        <line x1="0" y1="-219" x2="0" y2="-233" stroke-width="2.5" transform="rotate(50)" />
+        <line x1="0" y1="-219" x2="0" y2="-233" stroke-width="2.5" transform="rotate(60)" />
+        <line x1="0" y1="-219" x2="0" y2="-233" stroke-width="2.5" transform="rotate(70)" />
+        <line x1="0" y1="-219" x2="0" y2="-233" stroke-width="2.5" transform="rotate(80)" />
+        
+        <g stroke-width="1.2">
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(2)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(4)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(6)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(8)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(12)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(14)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(16)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(18)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(22)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(24)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(26)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(28)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(32)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(34)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(36)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(38)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(42)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(44)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(46)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(48)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(52)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(54)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(56)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(58)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(62)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(64)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(66)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(68)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(72)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(74)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(76)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(78)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(82)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(84)" />
+          <line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(86)" /><line x1="0" y1="-219" x2="0" y2="-226" transform="rotate(88)" />
+        </g>
+      </g>
+      <use href="#ticks-quadrant-1" transform="rotate(90)" />
+      <use href="#ticks-quadrant-1" transform="rotate(180)" />
+      <use href="#ticks-quadrant-1" transform="rotate(270)" />
+    </g>
+
+    
+    <circle cx="0" cy="0" r="147" fill="none" stroke="#0c203e" stroke-width="3.2" stroke-dasharray="6 6" />
+    <circle cx="0" cy="0" r="94" fill="none" stroke="#0c203e" stroke-width="4.5" />
+    <circle cx="0" cy="0" r="85" fill="none" stroke="#0c203e" stroke-width="1.2" />
+
+    
+    <g id="intercardinal-star" filter="url(#star-shadow)">
+      
+      <polygon points="0,0 24,-10 108,-108" fill="#03244f" />
+      <polygon points="0,0 10,-24 108,-108" fill="#183d66" />
+      
+      <polygon points="0,0 10,24 108,108" fill="#03244f" />
+      <polygon points="0,0 24,10 108,108" fill="#183d66" />
+      
+      <polygon points="0,0 -24,10 -108,108" fill="#03244f" />
+      <polygon points="0,0 -10,24 -108,108" fill="#183d66" />
+      
+      <polygon points="0,0 -10,-24 -108,-108" fill="#03244f" />
+      <polygon points="0,0 -24,-10 -108,-108" fill="#183d66" />
+    </g>
+
+    
+    <g id="east-west-points" filter="url(#star-shadow)">
+      
+      <polygon points="0,0 -24,-22 -208,0" fill="#02234b" />
+      <polygon points="0,0 -24,22 -208,0" fill="#1b3e63" />
+      
+      <polygon points="0,0 24,-22 208,0" fill="#02234b" />
+      <polygon points="0,0 24,22 208,0" fill="#1b3e63" />
+    </g>
+
+    
+    <g id="compass-needle" filter="url(#needle-shadow)">
+      
+      <polygon points="0,0 -24,0 0,-208" fill="#a81d20" />
+      <polygon points="0,0 24,0 0,-208" fill="#7c181a" />
+      
+      <polygon points="0,0 -24,0 0,208" fill="#1983a4" />
+      <polygon points="0,0 24,0 0,208" fill="#126880" />
+
+      
+      <circle cx="0" cy="0" r="24" fill="#9e1c1f" />
+      <path d="M -24,0 A 24,24 0 0,0 24,0 Z" fill="#167996" />
+      <circle cx="0" cy="0" r="11" fill="#c7c9cb" stroke="#58595b" stroke-width="1" />
+      <circle cx="0" cy="0" r="5" fill="#2c3540" />
+    </g>
+
+    
+    <g fill="#0c203e" font-family="&#39;Trebuchet MS&#39;, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" dominant-baseline="central">
+      
+      <text x="0" y="-268" font-size="36">N</text>
+      <text x="260" y="0" font-size="36">E</text>
+      <text x="0" y="268" font-size="36">S</text>
+      <text x="-268" y="0" font-size="36">w</text>
+
+      
+      <text x="0" y="-265" font-size="18" font-weight="600" transform="rotate(45)">NE</text>
+      <text x="0" y="-265" font-size="18" font-weight="600" transform="rotate(135)">SE</text>
+      <text x="0" y="-265" font-size="18" font-weight="600" transform="rotate(225)">SW</text>
+      <text x="0" y="-265" font-size="18" font-weight="600" transform="rotate(315)">NW</text>
+    </g>
+  </g>
+</svg>

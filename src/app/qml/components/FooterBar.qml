@@ -36,7 +36,7 @@ Rectangle {
       Material.accent: "#589632"
       text: qsTr("Support QGIS")
       icon.color: "#c53e38"
-      icon.source: "../images/love.svg"
+      icon.source: "qrc:/icons/love.svg"
       icon.width: 20
       icon.height: 20
       font.bold: true

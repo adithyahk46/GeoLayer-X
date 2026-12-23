@@ -1,4 +1,5 @@
 #include <QApplication>
+#include "window/WindowCornerManager.h"
 #include "mainwindow.h"
 #include <QSurfaceFormat>
 #include <QTimer>
@@ -41,6 +42,9 @@ extern "C" __declspec(dllexport) int glx_main(int argc, char* argv[])
 
 
     QApplication app(argc, argv);
+
+    // WindowCornerManager cornerManager;
+    // app.installEventFilter(&cornerManager);
 
     QCoreApplication::setOrganizationName("SpereGIS");
     QCoreApplication::setApplicationName("GeoLayer-X");

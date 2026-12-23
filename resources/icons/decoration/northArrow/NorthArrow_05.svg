@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" width="240" height="340">
+  
+  <g transform="translate(120, 195)">
+    
+    <polygon points="0,-105 -95,120 0,72" fill="#ffffff" />
+    
+    <polygon points="0,-105 95,120 0,72" fill="#080808" />
+    
+    <polygon points="0,-105 95,120 0,72 -95,120" fill="none" stroke="#080808" stroke-width="5.5" stroke-linejoin="miter" />
+    
+    <line x1="0" y1="-105" x2="0" y2="72" stroke="#080808" stroke-width="4.5" />
+    
+    <text x="0" y="-142" fill="#080808" font-family="&#39;Trebuchet MS&#39;, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="68" font-weight="600" text-anchor="middle" dominant-baseline="central">N</text>
+  </g>
+</svg>

@@ -45,11 +45,15 @@ add_library(${TARGET_APP_NAME} SHARED
     qml/newProject.qml
     qml.qrc
     ${RESOURCES_FILES}
+    window/WindowCornerManager.cpp window/WindowCornerManager.h
 
 )
 
 target_link_libraries(${TARGET_APP_NAME} PUBLIC UiFiles resources)
 
+if(WIN32)
+    target_link_libraries(${TARGET_APP_NAME} PRIVATE dwmapi)
+endif()
 
 # 3. Include Directories
 target_include_directories(${TARGET_APP_NAME} PRIVATE
@@ -102,3 +106,6 @@ install(TARGETS GeoLayer-X ${TARGET_APP_NAME}
     LIBRARY DESTINATION ${CMAKE_INSTALL_BINDIR}
     ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR}
 )
+
+include("${CMAKE_SOURCE_DIR}/cmake/DeployQt.cmake")
+glx_configure_qt_deployment()

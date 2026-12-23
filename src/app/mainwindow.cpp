@@ -10,6 +10,7 @@
 #include <QFileDialog>
 #include <QMessageBox>
 #include <QSignalBlocker>
+#include <QToolBar>
 
 #include "App.h"
 #include "plugins/Extrusion3D/Extrusion3D.h"
@@ -27,8 +28,24 @@ MainWindow::MainWindow(QWidget *parent) :
 {
     ui->setupUi(this);
 
+    // ui->menuToolbars->addAction(ui->toolbarProject->toggleViewAction());
+    // ui->menuToolbars->addAction(ui->toolbarMapIntraction->toggleViewAction());
+    // ui->menuToolbars->addAction(ui->toolBar->toggleViewAction());
+
     setCorner(Qt::BottomLeftCorner, Qt::LeftDockWidgetArea);
     setCorner(Qt::BottomRightCorner, Qt::RightDockWidgetArea);
+
+    auto *dock = new QDockWidget("Panels", this);
+    dock->setTitleBarWidget(new QWidget(dock));
+
+    auto *tabs = new QTabWidget(dock);
+    tabs->addTab(new QWidget, "Layers");
+    tabs->addTab(new QWidget, "Properties");
+    tabs->addTab(new QWidget, "Browser");
+
+    dock->setWidget(tabs);
+
+    addDockWidget(Qt::TopDockWidgetArea, dock);
 
 }
 

@@ -9,4 +9,8 @@
         <file alias="googlehybrid.png">../../resources/images/tiles/googlehybrid.png</file>
         <file alias="EsriWorldImagery.png">../../resources/images/tiles/EsriWorldImagery.png</file>
     </qresource>
+    <qresource prefix="/icons">
+        <file alias="love.svg">qml/images/love.svg</file>
+        <file alias="close.svg">qml/images/close.svg</file>
+    </qresource>
 </RCC>

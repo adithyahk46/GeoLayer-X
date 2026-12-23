@@ -1,33 +1,37 @@
 <RCC>
     <qresource prefix="/">
-        <file>icons/mActionAddPoints.png</file>
-        <file>icons/mActionAddPolygon.svg</file>
-        <file>icons/mActionAddPolyline.svg</file>
-        <file>icons/mActionAddRectangle.png</file>
-        <file>icons/mActionAddRing.svg</file>
-        <file>icons/mActionFileExit.svg</file>
-        <file>icons/mActionFileNew.svg</file>
-        <file>icons/mActionFileOpen.svg</file>
-        <file>icons/mActionFilePrint.svg</file>
-        <file>icons/mActionFileSave.svg</file>
-        <file>icons/mActionFileSaveAs.svg</file>
-        <file>icons/mActionZoomFullExtent.svg</file>
-        <file>icons/mActionZoomIn.svg</file>
-        <file>icons/mActionZoomLast.svg</file>
-        <file>icons/mActionZoomNext.svg</file>
-        <file>icons/mActionZoomOut.svg</file>
-        <file>icons/mActionZoomToArea.svg</file>
-        <file>icons/mActionZoomToLayer.svg</file>
         <file>icons/sync.png</file>
         <file>icons/sync.svg</file>
-        <file>icons/mActionOpenEarthFile.png</file>
         <file>images/tiles/EsriWorldImagery.png</file>
         <file>images/tiles/googlehybrid.png</file>
         <file>images/tiles/googlesatellite.png</file>
         <file>images/tiles/openstreetmap.png</file>
-        <file>icons/mActionToggleEditing.svg</file>
-        <file>icons/mActionEditCut.svg</file>
-        <file>icons/mActionEditPaste.svg</file>
-        <file>icons/mActionEditCopy.svg</file>
+    </qresource>
+    <qresource prefix="/icons/project">
+        <file alias="mActionOpenEarthFile.png">icons/project/mActionOpenEarthFile.png</file>
+        <file alias="mActionFileNew.svg">icons/project/mActionFileNew.svg</file>
+        <file alias="mActionFileOpen.svg">icons/project/mActionFileOpen.svg</file>
+        <file alias="mActionFileSave.svg">icons/project/mActionFileSave.svg</file>
+        <file alias="mActionFileSaveAs.svg">icons/project/mActionFileSaveAs.svg</file>
+    </qresource>
+    <qresource prefix="/icons/mapInteraction">
+        <file alias="mActionZoomFullExtent.svg">icons/mapInteraction/mActionZoomFullExtent.svg</file>
+        <file alias="mActionZoomIn.svg">icons/mapInteraction/mActionZoomIn.svg</file>
+        <file alias="mActionZoomOut.svg">icons/mapInteraction/mActionZoomOut.svg</file>
+        <file alias="mActionZoomToArea.svg">icons/mapInteraction/mActionZoomToArea.svg</file>
+    </qresource>
+    <qresource prefix="/icons/layerEdit">
+        <file alias="mActionAddPolygon.svg">icons/layerEdit/mActionAddPolygon.svg</file>
+        <file alias="mActionAddPolyline.svg">icons/layerEdit/mActionAddPolyline.svg</file>
+        <file alias="mActionAddRing.svg">icons/layerEdit/mActionAddRing.svg</file>
+        <file alias="mActionAddRectangle.png">icons/layerEdit/mActionAddRectangle.png</file>
+        <file alias="mActionAddPoints.png">icons/layerEdit/mActionAddPoints.png</file>
+        <file alias="mActionToggleEditing.svg">icons/layerEdit/mActionToggleEditing.svg</file>
+        <file alias="mActionEditCut.svg">icons/layerEdit/mActionEditCut.svg</file>
+        <file alias="mActionEditCopy.svg">icons/layerEdit/mActionEditCopy.svg</file>
+        <file alias="mActionEditPaste.svg">icons/layerEdit/mActionEditPaste.svg</file>
+    </qresource>
+    <qresource prefix="/icons">
+        <file alias="layerconfiguration.svg">icons/layerconfiguration.svg</file>
     </qresource>
 </RCC>

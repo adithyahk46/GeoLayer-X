@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" width="240" height="340">
+  
+  <g transform="translate(120, 195)">
+    
+    <polygon points="0,-115 -68,118 0,68" fill="#007dc5" />
+    
+    <polygon points="0,-115 68,118 0,68" fill="#236b99" />
+    
+    <text x="0" y="-148" fill="#007dc5" font-family="&#39;Trebuchet MS&#39;, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="64" font-weight="500" text-anchor="middle" dominant-baseline="central">N</text>
+  </g>
+</svg>
